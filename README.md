@@ -9,6 +9,7 @@ I built this project to practice Java decision-making and create a simple system
 ## Features
 
 - Calculates shipping costs
+- Estimate delivery times
 - Uses parcel weight and delivery distance
 - Applies different charges based on shipping criteria
 - Displays a shipping summary
@@ -22,7 +23,6 @@ I built this project to practice Java decision-making and create a simple system
 
 - Add shipping options (Standard, Express)
 -  Store shipment history
-- Estimate delivery times
 
 ## Example
 
