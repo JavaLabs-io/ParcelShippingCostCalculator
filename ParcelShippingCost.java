@@ -34,12 +34,23 @@ public class ParcelShippingCostCalculator {
             distanceCharge = 150;
         }
 
+        int estimatedDays;
+
+        if (distance <= 100) {
+            estimatedDays = 1;
+        } else if (distance <= 500) {
+            estimatedDays = 3;
+        } else {
+            estimatedDays = 5;
+        }
+
         int totalCost = baseCharge + weightCharge + distanceCharge;
 
         System.out.println("\n--- Shipping Summary ---");
-        System.out.println("Weight          : " + weight + " kg");
-        System.out.println("Distance        : " + distance + " km");
-        System.out.println("Shipping Cost   : ₹" + totalCost);
+        System.out.println("Weight             : " + weight + " kg");
+        System.out.println("Distance           : " + distance + " km");
+        System.out.println("Shipping Cost      : ₹" + totalCost);
+        System.out.println("Estimated Delivery : " + estimatedDays + " day(s)");
 
         input.close();
     }
