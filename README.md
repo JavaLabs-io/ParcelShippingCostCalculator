@@ -1,3 +1,4 @@
+![Java](https://img.shields.io/badge/Java-21-blue)
 # Parcel Shipping Cost Calculator
 
 A Java program that calculates shipping costs based on parcel weight and delivery distance.
