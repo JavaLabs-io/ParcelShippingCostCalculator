@@ -1,3 +1,4 @@
+![Maven](https://img.shields.io/badge/build-Maven-red)
 ![Java](https://img.shields.io/badge/Java-21-blue)
 # Parcel Shipping Cost Calculator
 
